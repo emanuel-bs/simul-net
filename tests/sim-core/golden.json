@@ -608,5 +608,18 @@
     "amostra:bbr": "4b8ef64be648f30d",
     "amostra:cmp": "37a0409951f4d915",
     "textos": "aa80e9d12d6e4625"
+  },
+  "modem": {
+    "c-pap": "c6ad51b21e3af72c",
+    "c-chap": "58c7a394d46b94e9",
+    "c-ruido": "43c66cec5ce7b308",
+    "c-v34": "276c9b56d37a741b",
+    "f-ocupado": "ada69186724cf086",
+    "f-sem-tom": "0273b542f21705a1",
+    "f-nao-atende": "797383db92195a23",
+    "f-treino": "cd1cf46752be7e08",
+    "f-senha": "4dead85b1f32c11b",
+    "amostra:dis": "56c3d432835b8928",
+    "textos": "121f3512103a5147"
   }
 }

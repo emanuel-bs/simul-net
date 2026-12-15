@@ -79,15 +79,33 @@ describe('registro de simuladores', () => {
   });
 });
 
+// Exceção decidida pelo autor: a página original do Dial-up 56K fica como página autônoma, só com o visual do Simul-Net.
+const LEGADOS_PERMITIDOS: Record<string, string> = { 'modem-dialup-56k': 'modem-dialup-56k.html' };
+
 describe('motor dos simuladores', () => {
-  it('todos os simuladores disponíveis são nativos e nenhum aponta para página autônoma', () => {
+  it('todos os simuladores disponíveis são nativos e nenhum aponta para página autônoma (exceto as exceções nomeadas)', () => {
     SIMS.filter((s) => s.status === 'available').forEach((s) => {
+      if (LEGADOS_PERMITIDOS[s.id]) {
+        expect(s.engine, s.id).toBe('legado');
+        expect(s.file, s.id).toBe(LEGADOS_PERMITIDOS[s.id]);
+        return;
+      }
       expect(s.engine, s.id).toBe('nativo');
       expect(s.file, s.id).toBeUndefined();
     });
   });
 
-  it('não restam páginas autônomas em public/sims', () => {
-    expect(existsSync(join(root, 'public', 'sims'))).toBe(false);
+  it('em public/sims só existem as páginas autônomas permitidas', () => {
+    const dir = join(root, 'public', 'sims');
+    const files = existsSync(dir) ? readdirSync(dir).sort() : [];
+    expect(files).toEqual(Object.values(LEGADOS_PERMITIDOS).sort());
+  });
+
+  it('as páginas autônomas têm o rodapé de crédito e não usam travessão longo nem meia-risca', () => {
+    Object.values(LEGADOS_PERMITIDOS).forEach((f) => {
+      const html = readFileSync(join(root, 'public', 'sims', f), 'utf8');
+      expect(html, f).toContain('Simulador desenvolvido pelo Prof. Dr. Laerte Peotta de Melo. Conteúdo elaborado com apoio de IA generativa, sob revisão do autor. Uso exclusivo para fins de ensino e pesquisa.');
+      expect(FORBIDDEN_DASHES.test(html), f).toBe(false);
+    });
   });
 });

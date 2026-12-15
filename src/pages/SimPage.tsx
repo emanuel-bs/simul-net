@@ -10,7 +10,8 @@ export function SimPage() {
   if (!sim) return <NotFound />;
   const category = CATEGORIES.find((c) => c.id === sim.category);
 
-  if (sim.status !== 'available' || sim.engine !== 'nativo') {
+  const legado = sim.status === 'available' && sim.engine === 'legado' && !!sim.file;
+  if (sim.status !== 'available' || (sim.engine !== 'nativo' && !legado)) {
     return (
       <div className="mx-auto w-full max-w-7xl space-y-4 px-4 py-8">
         <h1 className="text-3xl font-bold">{sim.title}</h1>
@@ -54,9 +55,14 @@ export function SimPage() {
         </details>
       </div>
       <div className="min-h-0 flex-1 overflow-hidden">
-        <ErroBancada key={sim.id} titulo={sim.title}>
-          <NativeSim id={sim.id} />
-        </ErroBancada>
+        {legado ? (
+          // Página autônoma em public/sims, com o próprio HTML, CSS e JavaScript.
+          <iframe key={sim.id} title={`Simulador: ${sim.title}`} src={`${import.meta.env.BASE_URL}sims/${sim.file}`} className="h-full w-full border-0 bg-bg" />
+        ) : (
+          <ErroBancada key={sim.id} titulo={sim.title}>
+            <NativeSim id={sim.id} />
+          </ErroBancada>
+        )}
       </div>
     </div>
   );

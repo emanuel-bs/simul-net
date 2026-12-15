@@ -31,4 +31,5 @@ export const NATIVE: Record<string, () => Promise<{ default: ProtocolDef }>> = {
   'ataques-tcp-udp': () => import('./ataques-tcp-udp/protocol'),
   'osi': () => import('./osi/protocol'),
   'congestionamento': () => import('./congestionamento/protocol'),
+  'modem': () => import('./modem/protocol'),
 };

@@ -427,15 +427,26 @@ async function extractLegacy(file) {
       ? { t: box.querySelector('.fh-title')?.textContent.trim(), p: [...box.querySelectorAll('p')].map((p) => p.innerHTML) }
       : undefined;
     ctl.dispatchEvent(new w.Event('blur'));
+    const range = ctl.tagName === 'INPUT' && ctl.type === 'range';
     return {
       id: ctl.id,
       label: c.textContent.replace(/\s+/g, ' ').trim(),
-      check: ctl.tagName === 'INPUT',
-      opts: ctl.tagName === 'SELECT' ? [...ctl.options].map((o) => o.textContent.trim()) : [],
-      def: ctl.tagName === 'SELECT' ? ctl.selectedOptions[0]?.textContent.trim() : (ctl.checked ? 'sim' : 'não'),
+      check: ctl.tagName === 'INPUT' && !range,
+      opts: ctl.tagName === 'SELECT' ? [...ctl.options].map((o) => o.textContent.trim()) : range ? [`faixa de ${ctl.min} a ${ctl.max}`] : [],
+      def: ctl.tagName === 'SELECT' ? ctl.selectedOptions[0]?.textContent.trim() : range ? ctl.value : (ctl.checked ? 'sim' : 'não'),
       help,
     };
   });
+  // Páginas com linha do tempo fixa (#steps): cada etapa é clicada e o painel de detalhe é lido.
+  r.etapas = [...d.querySelectorAll('#steps .step')].map((b) => {
+    const txt = (id) => d.getElementById(id)?.textContent ?? '';
+    const antes = txt('log').length;
+    try { b.click(); } catch { /* a reprodução de áudio não existe no jsdom */ }
+    // Só as linhas que a etapa acrescentou ao terminal, sem o horário (que mudaria a cada geração).
+    const log = txt('log').slice(antes).replace(/^\s*\[[^\]]*\]\s*/, '').trim().split('\n').join('; ');
+    return { titulo: txt('stage').trim(), desc: txt('desc').trim(), proto: txt('proto').trim().replace(/^Protocolo:\s*/, ''), log };
+  });
+  r.nota = [...d.querySelectorAll('main > p.muted')].map((p) => p.innerHTML).join('');
   const capRows = () => [...d.querySelectorAll('#capBody tr')].filter((tr) => !tr.classList.contains('placeholder-row'));
   for (const mode of cfg.modes ?? [{ label: '' }]) {
     if (mode.proto) {
@@ -444,7 +455,8 @@ async function extractLegacy(file) {
       if (subs[mode.sub]) subs[mode.sub].click();
     }
     let grp = '';
-    for (const el of [...d.getElementById('scenRow').children]) {
+    // Páginas sem a fileira de cenários (sequência fixa, como o Dial-up 56K) não têm cenários a extrair.
+    for (const el of [...(d.getElementById('scenRow')?.children ?? [])]) {
       if (el.classList.contains('scen-group')) { grp = el.textContent.trim(); continue; }
       if (el.tagName !== 'BUTTON') continue;
       el.click();
@@ -516,6 +528,19 @@ async function legacyPage(sim) {
   L.push(`- **RFCs e padrões:** ${sim.rfcs.join(', ')}`);
   if (sim.topics?.length) L.push(`- **Tópicos:** ${sim.topics.join('; ')}`);
   L.push('');
+
+  // Página de sequência fixa (linha do tempo em #steps, sem abas nem cenários): controles, etapas e a nota técnica da página.
+  if (x.etapas?.length && !x.scenarios.length) {
+    L.push('## 1. Controles\n');
+    for (const c of x.controls) L.push(`- **${c.label.replace(/ⓘ/g, '').trim()}**. Valores: ${c.check ? 'caixa de seleção' : c.opts.join('; ')}. Padrão: ${c.def}.`);
+    L.push('', '## 2. Etapas da linha do tempo\n', 'A página percorre as etapas em ordem ao clicar em Conectar; cada etapa também pode ser aberta diretamente na linha do tempo.\n');
+    L.push('| Nº | Etapa | Protocolo | O que acontece | Terminal |', '| --- | --- | --- | --- | --- |');
+    const cel = (s) => s.replace(/\|/g, '\\|');
+    x.etapas.forEach((e, i) => L.push(`| ${i + 1} | ${cel(e.titulo)} | ${cel(e.proto)} | ${cel(e.desc)} | ${e.log ? '`' + cel(e.log) + '`' : '-'} |`));
+    L.push('');
+    if (x.nota) L.push('## 3. Observações da página\n', md(x.nota) + '\n');
+    return L.join('\n') + footer;
+  }
 
   // Sequência (a partir da captura) só no TCP e UDP e no BGP; topologia só no BGP e nos simuladores de ataques. A seção de leitura dos diagramas existe apenas quando há figuras.
   const cfgL = LEGACY[sim.file] ?? {};

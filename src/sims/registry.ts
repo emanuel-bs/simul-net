@@ -1,4 +1,4 @@
-export type CategoryId = 'fundamentos' | 'camada-de-enlace' | 'camada-de-rede' | 'transporte' | 'protocolos-seguros';
+export type CategoryId = 'fundamentos' | 'camada-de-enlace' | 'camada-de-rede' | 'transporte' | 'protocolos-seguros' | 'modem';
 
 export interface Category {
   id: CategoryId;
@@ -54,6 +54,11 @@ export const CATEGORIES: Category[] = [
     id: 'protocolos-seguros',
     title: 'Protocolos de rede seguros',
     description: 'SSH, HTTPS e transferência de arquivos por dentro: negociação, troca de chaves, autenticação, certificados e hardening.',
+  },
+  {
+    id: 'modem',
+    title: 'Modem',
+    description: 'O acesso discado por dentro: comandos AT, sinais na linha telefônica, identificação e treinamento dos modems e o PPP até o IP, com a gravação real de uma conexão.',
   },
 ];
 
@@ -314,7 +319,6 @@ export const SIMS: SimMeta[] = [
     topics: ['Beacon, Probe e os três estados do cliente', 'Autenticação aberta, associação e recusa', 'CSMA/CA: DIFS, backoff, ACK e retransmissão', 'Colisões, nó oculto e RTS/CTS', 'Roaming, 802.11r e 802.11v', 'Economia de energia: TIM e PS-Poll', 'Canais em 2,4 GHz e interferência'],
     rfcs: ['IEEE 802.11-2020 (e emendas)', 'RFC 9542'],
     status: 'available',
-    novo: true,
     engine: 'nativo',
   },
   {
@@ -386,6 +390,28 @@ export const SIMS: SimMeta[] = [
     rfcs: ['RFC 3748', 'RFC 2865', 'RFC 3579', 'RFC 5216', 'RFC 9190', 'RFC 5080', 'IEEE 802.1X'],
     status: 'available',
     engine: 'nativo',
+  },
+  {
+    id: 'modem',
+    category: 'modem',
+    title: 'Modem discado (V.90 e PPP)',
+    summary: 'Uma conexão discada do comando AT ao primeiro datagrama IP, alinhada à gravação real de um modem V.90: tom de discagem e DTMF, identificação V.8bis e V.8, treinamento, CONNECT e o PPP com LCP, PAP ou CHAP e IPCP, com osciloscópio das amostras reais, LEDs do modem e as falhas BUSY, NO DIALTONE e NO CARRIER.',
+    topics: ['Comandos AT e códigos de resultado', 'Tom de discagem e DTMF', 'Identificação V.8bis e V.8', 'Treinamento V.34 e V.90', 'PPP: LCP, PAP, CHAP e IPCP', 'Osciloscópio com a gravação real'],
+    rfcs: ['RFC 1661', 'RFC 1662', 'RFC 1334', 'RFC 1994', 'RFC 1332', 'RFC 1877', 'ITU-T V.90', 'ITU-T V.8', 'ITU-T V.8bis', 'ITU-T V.34', 'ITU-T V.250', 'ITU-T Q.23'],
+    status: 'available',
+    novo: true,
+    engine: 'nativo',
+  },
+  {
+    id: 'modem-dialup-56k',
+    category: 'modem',
+    title: 'Simulador Dial-up 56K',
+    summary: 'A sequência de uma conexão discada 56K em treze etapas, da inicialização do modem à sessão PPP ativa, com o áudio real da gravação, osciloscópio da forma de onda, LEDs do modem, linha do tempo clicável e terminal de eventos.',
+    topics: ['Comandos Hayes AT e discagem DTMF', 'Negociação V.8 e treinamento V.90', 'PPP: LCP, PAP e IPCP', 'Áudio real e osciloscópio'],
+    rfcs: ['RFC 1661', 'RFC 1334', 'RFC 1332', 'ITU-T V.90', 'ITU-T V.8'],
+    status: 'available',
+    engine: 'legado',
+    file: 'modem-dialup-56k.html',
   },
 ];
 

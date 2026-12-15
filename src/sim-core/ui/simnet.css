@@ -449,3 +449,22 @@
 .simnet .osi-onion h3{margin:0 0 4px;font-size:14px;}
 .simnet .osi-onion .osi-box{border:2px solid color-mix(in srgb,var(--c) var(--a),transparent);background:color-mix(in srgb,var(--c) calc(var(--a) * .18),transparent);}
 .simnet .osi-now{font-size:13px;margin:8px 0 0;}
+/* Simulador de modem: painel de LEDs, terminal, osciloscópio e envoltória da gravação. */
+.simnet .mdm-leds{display:flex;flex-wrap:wrap;gap:10px;margin:6px 0 10px;}
+.simnet .mdm-led{display:flex;align-items:center;gap:6px;font-family:'IBM Plex Mono',monospace;font-size:12.5px;color:var(--ink);background:var(--panel-2);border:1px solid var(--border);border-radius:8px;padding:5px 9px;}
+.simnet .mdm-led span:last-child{color:var(--muted);font-family:'IBM Plex Sans',sans-serif;}
+.simnet .mdm-bulb{width:12px;height:12px;border-radius:50%;background:#34464b;border:1px solid var(--muted-line);}
+.simnet .mdm-bulb.on{background:#25ff7b;border-color:#25ff7b;box-shadow:0 0 8px #25ff7b;}
+.simnet .mdm-term{background:#030b10;color:#80e5b4;border-radius:8px;padding:10px 12px;font:12.5px/1.6 'IBM Plex Mono',monospace;white-space:pre-wrap;max-height:220px;overflow:auto;}
+.simnet .mdm-scope{width:100%;height:auto;max-height:220px;background:#030b10;border-radius:8px;display:block;}
+.simnet .mdm-grid{stroke:#143a39;stroke-width:1;}
+.simnet .mdm-wave{fill:none;stroke:#34ffad;stroke-width:1.6;}
+.simnet .mdm-env{width:100%;height:auto;max-height:80px;background:#030b10;border-radius:8px;display:block;}
+.simnet .mdm-env-bar{fill:var(--muted-line);}
+.simnet .mdm-env-sel{fill:rgba(242,166,90,0.25);}
+.simnet .mdm-cursor{stroke:var(--amber);stroke-width:2;}
+.simnet .mdm-audio{margin:6px 0 12px;}
+.simnet .mdm-audio audio{width:100%;max-width:560px;}
+.simnet .mdm-audio figcaption{color:var(--muted);font-size:13px;margin-top:4px;}
+.simnet .ref-body td audio{height:32px;max-width:260px;}
+@media (prefers-reduced-motion: reduce){.simnet .mdm-bulb.on{box-shadow:none;}}

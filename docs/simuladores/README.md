@@ -70,6 +70,15 @@ SSH, HTTPS e transferência de arquivos por dentro: negociação, troca de chave
 | Wi-Fi: segurança (WPA2 e WPA3) | - | planejado | IEEE 802.11-2020 (inclui 802.11i e 802.11w), IEEE 802.1X, [RFC 3748](https://www.rfc-editor.org/rfc/rfc3748) |
 | [802.1X e RADIUS (EAP)](802-1x.md) | nativo | disponível | [RFC 3748](https://www.rfc-editor.org/rfc/rfc3748), [RFC 2865](https://www.rfc-editor.org/rfc/rfc2865), [RFC 3579](https://www.rfc-editor.org/rfc/rfc3579), [RFC 5216](https://www.rfc-editor.org/rfc/rfc5216), [RFC 9190](https://www.rfc-editor.org/rfc/rfc9190), [RFC 5080](https://www.rfc-editor.org/rfc/rfc5080), IEEE 802.1X |
 
+## Modem
+
+O acesso discado por dentro: comandos AT, sinais na linha telefônica, identificação e treinamento dos modems e o PPP até o IP, com a gravação real de uma conexão.
+
+| Simulador | Motor | Situação | RFCs e padrões |
+| --- | --- | --- | --- |
+| [Modem discado (V.90 e PPP)](modem.md) | nativo | disponível | [RFC 1661](https://www.rfc-editor.org/rfc/rfc1661), [RFC 1662](https://www.rfc-editor.org/rfc/rfc1662), [RFC 1334](https://www.rfc-editor.org/rfc/rfc1334), [RFC 1994](https://www.rfc-editor.org/rfc/rfc1994), [RFC 1332](https://www.rfc-editor.org/rfc/rfc1332), [RFC 1877](https://www.rfc-editor.org/rfc/rfc1877), ITU-T V.90, ITU-T V.8, ITU-T V.8bis, ITU-T V.34, ITU-T V.250, ITU-T Q.23 |
+| [Simulador Dial-up 56K](modem-dialup-56k.md) | legado | disponível | [RFC 1661](https://www.rfc-editor.org/rfc/rfc1661), [RFC 1334](https://www.rfc-editor.org/rfc/rfc1334), [RFC 1332](https://www.rfc-editor.org/rfc/rfc1332), ITU-T V.90, ITU-T V.8 |
+
 
 ---
 

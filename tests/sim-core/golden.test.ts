@@ -28,6 +28,7 @@ import { ipv4Protocol } from '../../src/sims/ipv4/protocol';
 import { ipv6Protocol } from '../../src/sims/ipv6/protocol';
 import { ataquesProtocol } from '../../src/sims/ataques-tcp-udp/protocol';
 import { osiProtocol } from '../../src/sims/osi/protocol';
+import { modemProtocol } from '../../src/sims/modem/protocol';
 import { ospfProtocol } from '../../src/sims/ospf/protocol';
 import { ripProtocol } from '../../src/sims/rip/protocol';
 import { x8021Protocol } from '../../src/sims/802-1x/protocol';
@@ -100,6 +101,7 @@ const SIMS: [string, ProtocolDef][] = [
   ['ipv4', ipv4Protocol],
   ['ipv6', ipv6Protocol],
   ['congestionamento', congestionamentoProtocol],
+  ['modem', modemProtocol],
 ];
 
 describe.each(SIMS)('impressões digitais: %s', (name, def) => {
