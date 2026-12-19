@@ -431,6 +431,8 @@ export const NAO_SIGLAS = new Set([
   'NEW', 'REPLIED', 'SYN-RECEIVED', 'LISTEN', 'ANY', 'NULL', 'OPERATIONAL', 'HEADERS', 'SETTINGS', 'DOWNGRD',
   'PROT', 'AUTH', 'PORT', 'LIST', 'STOR', 'PASV', 'PASS', 'RETR', 'USER', 'USERAUTH', 'EPSV', 'PBSZ', 'EPRT', 'WRITE', 'OPENDIR', 'READDIR', 'DADOS', 'STATUS', 'NAME',
   'DISCONNECT', 'REPLY', 'WARNING', 'REMOTE', 'HOST', 'IDENTIFICATION', 'HAS', 'CHANGED', 'ROOT', 'LOGIN', 'CONNECT', 'RESPONSE', 'CLOSE',
+  // comandos AT do modem (ITU-T V.250)
+  'ATDT',
   // nomes de produtos, documentos, versões, unidades e combinações cujas partes já têm entrada
   'BIND', 'CUBIC', 'X11', 'KB', 'MB', 'II', 'L4', 'SC', 'CA/B', 'SSH-1', 'SSH-2', 'BGP-4', 'RIPE-580', 'CVE-2023-48795', 'BRIDGE-MIB', 'NAS-IP', 'RADIUS/1',
   'IDS/IPS', 'RPKI/ROV', 'SYN/ACK', 'R2/R3', 'ECDHE-ECDSA', 'ECDHE/DHE', 'TCP-MD5', 'LDP-IGP', 'MPLS/BGP', 'RACK-TLP', 'DTLS-SRTP', 'DSA/RSA', 'RSA/DSA', 'HMAC-SHA2-512-ETM',
