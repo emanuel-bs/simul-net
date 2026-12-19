@@ -184,7 +184,7 @@ export const GLOSSARIO: Sigla[] = [
   { sigla: 'PEAP', expansao: 'Protected Extensible Authentication Protocol', serve: 'método EAP que abre um túnel TLS, validado pelo certificado do servidor, e autentica o usuário por senha dentro dele', partes: ['EAP'] },
   { sigla: 'EAP-MD5', expansao: 'Extensible Authentication Protocol, Message Digest 5', serve: 'método EAP simples, por desafio e hash, sem autenticar o servidor e sem cifra; considerado inseguro', partes: ['EAP', 'MD5'] },
   { sigla: 'NAS', expansao: 'Network Access Server', pt: 'servidor de acesso à rede', serve: 'equipamento que controla a porta e fala RADIUS com o servidor: o switch ou o AP', escopo: ['802-1x'] },
-  { sigla: 'CHAP', expansao: 'Challenge-Handshake Authentication Protocol', serve: 'autenticação por desafio e resposta com hash, sem enviar a senha em claro; base do MSCHAPv2', escopo: ['802-1x'] },
+  { sigla: 'CHAP', expansao: 'Challenge-Handshake Authentication Protocol', serve: 'autenticação por desafio e resposta com hash, sem enviar a senha em claro; base do MSCHAPv2', escopo: ['802-1x', 'modem', 'modem-dialup-56k'] },
   { sigla: 'PAE', expansao: 'Port Access Entity', pt: 'entidade de acesso à porta', serve: 'parte do 802.1X que, no suplicante e no autenticador, controla o estado autorizado ou não autorizado da porta', escopo: ['802-1x'] },
   { sigla: 'IANA', expansao: 'Internet Assigned Numbers Authority', serve: 'mantém os registros de números e nomes usados nos protocolos, como portas, tipos de mensagem e números de sistema autônomo' },
   { sigla: 'MSK', expansao: 'Master Session Key', pt: 'chave mestra da sessão', serve: 'chave derivada do método EAP e entregue ao autenticador para gerar as chaves da sessão', escopo: ['802-1x'] },
@@ -405,6 +405,13 @@ export const GLOSSARIO: Sigla[] = [
   { sigla: 'EUI-64', expansao: 'Extended Unique Identifier de 64 bits', pt: 'identificador único estendido de 64 bits', serve: 'identificador de interface formado a partir do MAC, com ff:fe no meio e o bit U/L invertido; revela o MAC, por isso há alternativas temporárias', escopo: ['ipv6'] },
   { sigla: 'RS', expansao: 'Router Solicitation', pt: 'solicitação de roteador', serve: 'mensagem ICMPv6 (tipo 133) com que o host pede um Router Advertisement sem esperar o próximo envio periódico', escopo: ['ipv6'] },
   { sigla: 'NA', expansao: 'Neighbor Advertisement', pt: 'anúncio de vizinho', serve: 'mensagem ICMPv6 (tipo 136) que informa o MAC de um endereço, em resposta a um Neighbor Solicitation', escopo: ['ipv6'] },
+  // ---- modem discado e PPP ----
+  { sigla: 'AT', expansao: 'Attention (comandos Hayes, ITU-T V.250)', pt: 'comandos AT', serve: 'conjunto de comandos de texto iniciados por AT com que o computador configura o modem, manda discar (ATDT) e recebe códigos de resultado como OK e CONNECT', escopo: ['modem', 'modem-dialup-56k'] },
+  { sigla: 'DTMF', expansao: 'Dual-Tone Multi-Frequency', pt: 'multifrequência de dois tons', serve: 'discagem por tons (ITU-T Q.23): cada dígito é a soma de uma frequência baixa e uma alta, reconhecida pela central telefônica', escopo: ['modem', 'modem-dialup-56k'] },
+  { sigla: 'PPP', expansao: 'Point-to-Point Protocol', pt: 'protocolo ponto a ponto', serve: 'protocolo de enlace (RFC 1661) que leva datagramas IP pela linha discada, com abertura do enlace, autenticação e configuração da camada de rede', escopo: ['modem', 'modem-dialup-56k'] },
+  { sigla: 'LCP', expansao: 'Link Control Protocol', pt: 'protocolo de controle de enlace', serve: 'parte do PPP (RFC 1661) que abre, configura, testa e encerra o enlace, negociando opções como o protocolo de autenticação', escopo: ['modem', 'modem-dialup-56k'] },
+  { sigla: 'PAP', expansao: 'Password Authentication Protocol', pt: 'protocolo de autenticação por senha', serve: 'autenticação do PPP (RFC 1334) em que o computador envia usuário e senha em texto, sem proteção', escopo: ['modem', 'modem-dialup-56k'] },
+  { sigla: 'IPCP', expansao: 'Internet Protocol Control Protocol', pt: 'protocolo de controle do IP', serve: 'protocolo de controle de rede do PPP (RFC 1332) que configura o endereço IP do assinante e, com a RFC 1877, os servidores DNS', escopo: ['modem', 'modem-dialup-56k'] },
 ];
 
 /** Siglas que aparecem nos documentos mas não são siglas de glossário: métodos, estados, nomes de equipamentos de exemplo. */

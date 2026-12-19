@@ -44,8 +44,15 @@ Significado e finalidade das siglas usadas neste documento.
 
 | Sigla | Significado | Para que serve |
 | --- | --- | --- |
+| **AT** | Attention (comandos Hayes, ITU-T V.250), comandos AT | conjunto de comandos de texto iniciados por AT com que o computador configura o modem, manda discar (ATDT) e recebe códigos de resultado como OK e CONNECT |
+| **CHAP** | Challenge-Handshake Authentication Protocol | autenticação por desafio e resposta com hash, sem enviar a senha em claro; base do MSCHAPv2 |
 | **DNS** | Domain Name System, sistema de nomes de domínio | traduz nomes (www.exemplo.org) em endereços IP e guarda outros registros do domínio |
+| **DTMF** | Dual-Tone Multi-Frequency, multifrequência de dois tons | discagem por tons (ITU-T Q.23): cada dígito é a soma de uma frequência baixa e uma alta, reconhecida pela central telefônica |
 | **IP** | Internet Protocol, protocolo de internet | endereça e encaminha pacotes entre redes, de origem a destino |
+| **IPCP** | Internet Protocol Control Protocol, protocolo de controle do IP | protocolo de controle de rede do PPP ([RFC 1332](https://www.rfc-editor.org/rfc/rfc1332)) que configura o endereço IP do assinante e, com a [RFC 1877](https://www.rfc-editor.org/rfc/rfc1877), os servidores DNS |
+| **LCP** | Link Control Protocol, protocolo de controle de enlace | parte do PPP ([RFC 1661](https://www.rfc-editor.org/rfc/rfc1661)) que abre, configura, testa e encerra o enlace, negociando opções como o protocolo de autenticação |
+| **PAP** | Password Authentication Protocol, protocolo de autenticação por senha | autenticação do PPP ([RFC 1334](https://www.rfc-editor.org/rfc/rfc1334)) em que o computador envia usuário e senha em texto, sem proteção |
+| **PPP** | Point-to-Point Protocol, protocolo ponto a ponto | protocolo de enlace ([RFC 1661](https://www.rfc-editor.org/rfc/rfc1661)) que leva datagramas IP pela linha discada, com abertura do enlace, autenticação e configuração da camada de rede |
 
 
 ---
