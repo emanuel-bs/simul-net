@@ -8,7 +8,7 @@ test('a página inicial lista as categorias e os simuladores disponíveis', asyn
   page.on('pageerror', (e) => errors.push(e.message));
   await page.goto('./#/');
   await expect(page.getByRole('heading', { level: 1, name: 'Simul-Net' })).toBeVisible();
-  for (const c of CATEGORIES) await expect(page.getByRole('heading', { level: 3, name: c.title })).toBeVisible();
+  for (const c of CATEGORIES) await expect(page.getByRole('heading', { level: 3, name: c.title, exact: true })).toBeVisible();
   const available = SIMS.filter((s) => s.status === 'available');
   await expect(page.getByRole('link', { name: /Abrir simulador/ })).toHaveCount(available.length);
   await expect(page.getByRole('link', { name: /^Documentação\s*:/ })).toHaveCount(available.length);
