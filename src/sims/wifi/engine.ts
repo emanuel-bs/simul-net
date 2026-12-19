@@ -340,7 +340,7 @@ export function buildDesc(P: DescParams): Trace {
     label: full ? 'Association Response (recusada)' : 'Association Response',
     gap: DIFS + 2 * SLOT,
     color: full ? C0.bad : undefined,
-    d: mgmt(c, 'Association Response', 1, 'ap', 'sta', [{ sec: 'Corpo da Association Response' }, capField(priv), ['Status Code', full ? '17' : '0 (sucesso)', full ? 'AP incapaz de tratar mais estações associadas' : 'associação aceita'], ['Association ID (AID)', full ? '(não atribuído)' : '1', full ? '' : 'identifica o cliente nos TIMs e no PS-Poll'], ratesIe, htIe], MAC.ap),
+    d: mgmt(c, 'Association Response', 1, 'ap', 'sta', [{ sec: 'Corpo da Association Response' }, capField(priv), ['Status Code', full ? '17' : '0 (sucesso)', full ? 'AP incapaz de tratar mais estações associadas' : 'associação aceita'], ['Association ID (AID)', full ? '(não atribuído)' : '1 (0xC001 no campo)', full ? '' : 'AID 1 nos 14 bits menos significativos e os 2 mais significativos em 1 (IEEE 802.11-2024, 9.4.1.8); identifica o cliente nos TIMs e no PS-Poll'], ratesIe, htIe], MAC.ap),
     len: LEN.assocResp,
     dur: T_MGMT,
     info: full ? 'status 17: AP lotado' : 'status 0, AID 1',
