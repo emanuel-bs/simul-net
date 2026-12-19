@@ -44,12 +44,13 @@ export function AppLayout() {
         Pular para o conteúdo
       </a>
       <header ref={headerRef} className="sticky top-0 z-40 border-b border-line bg-surface">
-        <div className={`mx-auto flex flex-wrap items-center gap-x-2 gap-y-2 px-4 sm:gap-3 ${workbench ? 'max-w-none py-1' : 'max-w-7xl py-3'}`}>
-          <NavLink to="/" className="whitespace-nowrap text-lg font-bold text-title sm:mr-4 sm:text-xl">
+        <div className={`mx-auto flex flex-wrap items-center gap-x-2 gap-y-2 px-4 sm:gap-3 lg:flex-nowrap ${workbench ? 'max-w-none py-1' : 'max-w-7xl py-3'}`}>
+          <NavLink to="/" className="shrink-0 whitespace-nowrap text-lg font-bold text-title sm:mr-4 sm:text-xl">
             Simul<span className="text-accent">-Net</span>
           </NavLink>
-          {/* Telas estreitas: o menu fica numa linha própria, abaixo, rolando na horizontal, para o cabeçalho travado ocupar pouco da tela. */}
-          <nav aria-label="Principal" className="order-last -mx-4 flex w-[calc(100%+2rem)] gap-1 overflow-x-auto px-4 pb-1 lg:order-none lg:mx-0 lg:w-auto lg:flex-wrap lg:overflow-visible lg:px-0 lg:pb-0">
+          {/* Telas estreitas: o menu fica numa linha própria, abaixo, rolando na horizontal. Telas largas: o cabeçalho nunca quebra
+              (a bancada dos simuladores conta com a altura de uma linha) e, se faltar espaço, o menu rola na horizontal. */}
+          <nav aria-label="Principal" className="order-last -mx-4 flex w-[calc(100%+2rem)] gap-1 overflow-x-auto px-4 pb-1 lg:order-none lg:mx-0 lg:w-auto lg:min-w-0 lg:flex-1 lg:px-0 lg:pb-0">
             <NavLink to="/" end className={link}>
               Início
             </NavLink>
@@ -61,7 +62,7 @@ export function AppLayout() {
           </nav>
           <a
             href="https://peotta.github.io/"
-            className="ml-auto whitespace-nowrap rounded-lg px-1 py-1 text-sm font-semibold text-accent sm:px-3 sm:text-base underline-offset-4 hover:underline"
+            className="ml-auto shrink-0 whitespace-nowrap rounded-lg px-1 py-1 text-sm font-semibold text-accent sm:px-3 sm:text-base underline-offset-4 hover:underline"
           >
             peotta.github.io
           </a>
@@ -69,7 +70,7 @@ export function AppLayout() {
             type="button"
             onClick={toggle}
             aria-pressed={theme === 'dark'}
-            className="min-h-9 whitespace-nowrap rounded-lg border border-line px-3 text-sm font-semibold sm:px-4 sm:text-base hover:bg-surface2"
+            className="min-h-9 shrink-0 whitespace-nowrap rounded-lg border border-line px-3 text-sm font-semibold sm:px-4 sm:text-base hover:bg-surface2"
           >
             Tema: {theme === 'dark' ? 'escuro' : 'claro'}
           </button>
