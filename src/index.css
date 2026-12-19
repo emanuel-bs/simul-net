@@ -2,21 +2,26 @@
 
 @custom-variant dark (&:where(.dark, .dark *));
 
-/* Paleta dos simuladores (azul-marinho e verde-água), com contraste AA. O tema escuro é o padrão. */
+/* Paleta UnB, a mesma do portal peotta.github.io e das disciplinas (tema claro, padrão), com contraste AA. */
 :root {
-  --bg: #f4f8fc;
+  --bg: #f5f8fc;
   --surface: #ffffff;
-  --surface-2: #e9f0f8;
-  --text: #0b2447;
-  --muted: #475b78;
-  --line: #c9d6e6;
-  --accent: #0f766e;
+  --surface-2: #e8eff7;
+  --text: #0c2340;
+  --muted: #4a5d78;
+  --line: #c8d5e5;
+  --title: #003366;
+  --accent: #006633;
   --accent-ink: #ffffff;
-  --ok: #036b4d;
-  --warn: #b45309;
+  --ok: #006633;
+  --warn: #a8500a;
   --danger: #b91c1c;
+  /* Tipografia do portal: Inter para o texto (carregada em index.html) e a pilha monoespaçada do terminal do portal. */
+  --font-ui: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-code: SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
 }
 
+/* Tema escuro (opcional). */
 .dark {
   --bg: #081a34;
   --surface: #0f2a4d;
@@ -26,6 +31,7 @@
   --line: #1f4270;
   --accent: #5fd4c0;
   --accent-ink: #06231c;
+  --title: #eaf2fb;
   --ok: #5fd4c0;
   --warn: #f2a65a;
   --danger: #e2574c;
@@ -38,13 +44,14 @@
   --color-ink: var(--text);
   --color-muted: var(--muted);
   --color-line: var(--line);
+  --color-title: var(--title);
   --color-accent: var(--accent);
   --color-accent-ink: var(--accent-ink);
   --color-ok: var(--ok);
   --color-warn: var(--warn);
   --color-danger: var(--danger);
-  --font-sans: "IBM Plex Sans", ui-sans-serif, system-ui, -apple-system, "Inter", Roboto, sans-serif;
-  --font-mono: "IBM Plex Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+  --font-sans: var(--font-ui);
+  --font-mono: var(--font-code);
 }
 
 html {
@@ -54,8 +61,17 @@ html {
 body {
   background: var(--bg);
   color: var(--text);
-  font-family: var(--font-sans);
+  font-family: var(--font-ui);
   line-height: 1.55;
+}
+
+/* Títulos em azul UnB, como no portal (no tema escuro, a cor do texto). */
+@layer base {
+  h1,
+  h2,
+  h3 {
+    color: var(--title);
+  }
 }
 
 :focus-visible {

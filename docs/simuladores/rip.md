@@ -134,7 +134,7 @@ As duas técnicas evitam o laço entre **dois** vizinhos, mas não os laços de 
 **Legenda:** 🟥 R2 (métrica 2) · 🟦 R3 (métrica 3) · 🟩 R6 (métrica 4)
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#dd2e44, #2f80ed, #2e9e4f"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#d63a3a, #2f7fc4, #1f9a5a"}}}}%%
 %% legenda: R2 (métrica 2) | R3 (métrica 3) | R6 (métrica 4)
 xychart-beta
   title "Convergência: a métrica de R1 a cada rodada"
@@ -150,7 +150,7 @@ xychart-beta
 **Legenda:** 🟥 R1 · 🟦 R2 · 🟩 R4 · 🟧 16 (infinito)
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#dd2e44, #2f80ed, #2e9e4f, #f4900c"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#d63a3a, #2f7fc4, #1f9a5a, #c96a12"}}}}%%
 %% legenda: R1 | R2 | R4 | 16 (infinito)
 xychart-beta
   title "Queda do enlace R2 / R3: a rede se recupera em poucas rodadas"
@@ -167,7 +167,7 @@ xychart-beta
 **Legenda:** 🟥 Sem split horizon · 🟦 Com split horizon e poison reverse · 🟧 16 (infinito)
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#dd2e44, #2f80ed, #f4900c"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#d63a3a, #2f7fc4, #c96a12"}}}}%%
 %% legenda: Sem split horizon | Com split horizon e poison reverse | 16 (infinito)
 xychart-beta
   title "Contagem ao infinito: R6 isolado"
@@ -334,7 +334,7 @@ O caminho do PC-A ao PC-B é R1, R2, R3, R6, com 3 saltos.
 **Legenda:** 🟥 R2 (métrica 2) · 🟦 R3 (métrica 3) · 🟩 R6 (métrica 4)
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#dd2e44, #2f80ed, #2e9e4f"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#d63a3a, #2f7fc4, #1f9a5a"}}}}%%
 %% legenda: R2 (métrica 2) | R3 (métrica 3) | R6 (métrica 4)
 xychart-beta
   title "Rotas de R1 aprendidas a cada rodada: Convergência do RIPv2"
@@ -477,7 +477,7 @@ flowchart LR
 **Legenda:** 🟥 R2 (métrica 2) · 🟦 R3 (métrica 3) · 🟩 R6 (métrica 4)
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#dd2e44, #2f80ed, #2e9e4f"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#d63a3a, #2f7fc4, #1f9a5a"}}}}%%
 %% legenda: R2 (métrica 2) | R3 (métrica 3) | R6 (métrica 4)
 xychart-beta
   title "Rotas de R1 aprendidas a cada rodada: O RIP ignora o custo"
@@ -627,7 +627,7 @@ A rede já convergiu. O enlace **L3 (R2 / R3)** cai: R2 e R3 marcam com métrica
 **Legenda:** 🟥 R1 · 🟦 R2 · 🟩 R4 · 🟧 16 (infinito)
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#dd2e44, #2f80ed, #2e9e4f, #f4900c"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#d63a3a, #2f7fc4, #1f9a5a, #c96a12"}}}}%%
 %% legenda: R1 | R2 | R4 | 16 (infinito)
 xychart-beta
   title "Reconvergência após a falha: Queda do enlace R2 / R3"
@@ -767,7 +767,7 @@ flowchart LR
 **Legenda:** 🟥 Sem split horizon · 🟧 16 (infinito)
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#dd2e44, #f4900c"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#d63a3a, #c96a12"}}}}%%
 %% legenda: Sem split horizon | 16 (infinito)
 xychart-beta
   title "Contagem ao infinito: Contagem ao infinito (sem split horizon)"
@@ -979,7 +979,7 @@ A mesma falha, agora com split horizon e poison reverse. Ele evita o laço entre
 **Legenda:** 🟥 Com split horizon · 🟧 16 (infinito)
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#dd2e44, #f4900c"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#d63a3a, #c96a12"}}}}%%
 %% legenda: Com split horizon | 16 (infinito)
 xychart-beta
   title "Contagem ao infinito: Isolamento com split horizon"

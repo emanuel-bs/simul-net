@@ -145,7 +145,7 @@ Os gráficos abaixo comparam as três versões nas mesmas condições. Os valore
 **Legenda:** 🟥 HTTP/1.1 · 🟦 HTTP/2 · 🟩 HTTP/3
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#dd2e44, #2f80ed, #2e9e4f"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#d63a3a, #2f7fc4, #1f9a5a"}}}}%%
 %% legenda: HTTP/1.1 | HTTP/2 | HTTP/3
 xychart-beta
   title "Tempo para carregar a página (8 recursos) conforme o RTT"
@@ -161,7 +161,7 @@ xychart-beta
 **Legenda:** 🟥 HTTP/1.1 · 🟦 HTTP/2 · 🟩 HTTP/3
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#dd2e44, #2f80ed, #2e9e4f"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#d63a3a, #2f7fc4, #1f9a5a"}}}}%%
 %% legenda: HTTP/1.1 | HTTP/2 | HTTP/3
 xychart-beta
   title "Chegada de 16 recursos, RTT de 80 ms"
@@ -177,7 +177,7 @@ xychart-beta
 **Legenda:** 🟥 HTTP/1.1 · 🟦 HTTP/2 · 🟩 HTTP/3
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#dd2e44, #2f80ed, #2e9e4f"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#d63a3a, #2f7fc4, #1f9a5a"}}}}%%
 %% legenda: HTTP/1.1 | HTTP/2 | HTTP/3
 xychart-beta
   title "Perda de um pacote de /app.js, RTT de 200 ms"
@@ -355,7 +355,7 @@ Depois do HTML, ele abre mais 5 conexões. Cada uma paga o próprio handshake de
 **Legenda:** 🟥 HTTP/1.1 · 🟦 HTTP/2 · 🟩 HTTP/3
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#dd2e44, #2f80ed, #2e9e4f"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#d63a3a, #2f7fc4, #1f9a5a"}}}}%%
 %% legenda: HTTP/1.1 | HTTP/2 | HTTP/3
 xychart-beta
   title "Recursos recebidos ao longo do tempo: Seis conexões paralelas"
@@ -452,7 +452,7 @@ Veja na aba Cascata os degraus, um recurso depois do outro.
 **Legenda:** 🟥 HTTP/1.1 · 🟦 HTTP/2 · 🟩 HTTP/3
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#dd2e44, #2f80ed, #2e9e4f"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#d63a3a, #2f7fc4, #1f9a5a"}}}}%%
 %% legenda: HTTP/1.1 | HTTP/2 | HTTP/3
 xychart-beta
   title "Recursos recebidos ao longo do tempo: Uma conexão, pedidos em fila"
@@ -527,7 +527,7 @@ Duas conexões e uma imagem de 400 KB logo depois do HTML. A conexão que a rece
 **Legenda:** 🟥 HTTP/1.1 · 🟦 HTTP/2 · 🟩 HTTP/3
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#dd2e44, #2f80ed, #2e9e4f"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#d63a3a, #2f7fc4, #1f9a5a"}}}}%%
 %% legenda: HTTP/1.1 | HTTP/2 | HTTP/3
 xychart-beta
   title "Recursos recebidos ao longo do tempo: Imagem grande ocupa a conexão"
@@ -623,7 +623,7 @@ flowchart LR
 **Legenda:** 🟥 HTTP/1.1 · 🟦 HTTP/2 · 🟩 HTTP/3
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#dd2e44, #2f80ed, #2e9e4f"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#d63a3a, #2f7fc4, #1f9a5a"}}}}%%
 %% legenda: HTTP/1.1 | HTTP/2 | HTTP/3
 xychart-beta
   title "Recursos recebidos ao longo do tempo: HTTP sem TLS"
@@ -715,7 +715,7 @@ flowchart LR
 **Legenda:** 🟥 HTTP/1.1 · 🟦 HTTP/2 · 🟩 HTTP/3
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#dd2e44, #2f80ed, #2e9e4f"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#d63a3a, #2f7fc4, #1f9a5a"}}}}%%
 %% legenda: HTTP/1.1 | HTTP/2 | HTTP/3
 xychart-beta
   title "Recursos recebidos ao longo do tempo: Perda de um pacote"
@@ -829,7 +829,7 @@ Repare no HPACK: o primeiro pedido tem cerca de 330 bytes de cabeçalho e os seg
 **Legenda:** 🟥 HTTP/1.1 · 🟦 HTTP/2 · 🟩 HTTP/3
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#dd2e44, #2f80ed, #2e9e4f"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#d63a3a, #2f7fc4, #1f9a5a"}}}}%%
 %% legenda: HTTP/1.1 | HTTP/2 | HTTP/3
 xychart-beta
   title "Recursos recebidos ao longo do tempo: Uma conexão, vários fluxos"
@@ -905,7 +905,7 @@ sequenceDiagram
 **Legenda:** 🟥 HTTP/1.1 · 🟦 HTTP/2 · 🟩 HTTP/3
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#dd2e44, #2f80ed, #2e9e4f"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#d63a3a, #2f7fc4, #1f9a5a"}}}}%%
 %% legenda: HTTP/1.1 | HTTP/2 | HTTP/3
 xychart-beta
   title "Recursos recebidos ao longo do tempo: Muitos recursos"
@@ -998,7 +998,7 @@ A imagem fica pronta mais tarde porque disputa a banda, mas nada fica parado esp
 **Legenda:** 🟥 HTTP/1.1 · 🟦 HTTP/2 · 🟩 HTTP/3
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#dd2e44, #2f80ed, #2e9e4f"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#d63a3a, #2f7fc4, #1f9a5a"}}}}%%
 %% legenda: HTTP/1.1 | HTTP/2 | HTTP/3
 xychart-beta
   title "Recursos recebidos ao longo do tempo: Imagem grande sem bloquear"
@@ -1092,7 +1092,7 @@ flowchart LR
 **Legenda:** 🟥 HTTP/1.1 · 🟦 HTTP/2 · 🟩 HTTP/3
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#dd2e44, #2f80ed, #2e9e4f"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#d63a3a, #2f7fc4, #1f9a5a"}}}}%%
 %% legenda: HTTP/1.1 | HTTP/2 | HTTP/3
 xychart-beta
   title "Recursos recebidos ao longo do tempo: Rede de alta latência"
@@ -1169,7 +1169,7 @@ Um pacote de /app.js se perde. Como todos os fluxos compartilham uma só conexã
 **Legenda:** 🟥 HTTP/1.1 · 🟦 HTTP/2 · 🟩 HTTP/3
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#dd2e44, #2f80ed, #2e9e4f"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#d63a3a, #2f7fc4, #1f9a5a"}}}}%%
 %% legenda: HTTP/1.1 | HTTP/2 | HTTP/3
 xychart-beta
   title "Recursos recebidos ao longo do tempo: Perda: bloqueio no TCP"
@@ -1265,7 +1265,7 @@ Cada pedido usa um fluxo QUIC próprio, com ordem e recuperação de perda indep
 **Legenda:** 🟥 HTTP/1.1 · 🟦 HTTP/2 · 🟩 HTTP/3
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#dd2e44, #2f80ed, #2e9e4f"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#d63a3a, #2f7fc4, #1f9a5a"}}}}%%
 %% legenda: HTTP/1.1 | HTTP/2 | HTTP/3
 xychart-beta
   title "Recursos recebidos ao longo do tempo: Handshake de 1 RTT"
@@ -1340,7 +1340,7 @@ Os dados 0-RTT podem ser reenviados por um atacante; por isso só pedidos que n�
 **Legenda:** 🟥 HTTP/1.1 · 🟦 HTTP/2 · 🟩 HTTP/3
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#dd2e44, #2f80ed, #2e9e4f"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#d63a3a, #2f7fc4, #1f9a5a"}}}}%%
 %% legenda: HTTP/1.1 | HTTP/2 | HTTP/3
 xychart-beta
   title "Recursos recebidos ao longo do tempo: Retomada com 0-RTT"
@@ -1422,7 +1422,7 @@ flowchart LR
 **Legenda:** 🟥 HTTP/1.1 · 🟦 HTTP/2 · 🟩 HTTP/3
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#dd2e44, #2f80ed, #2e9e4f"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#d63a3a, #2f7fc4, #1f9a5a"}}}}%%
 %% legenda: HTTP/1.1 | HTTP/2 | HTTP/3
 xychart-beta
   title "Recursos recebidos ao longo do tempo: Rede de alta latência"
@@ -1500,7 +1500,7 @@ Os outros fluxos entregam seus dados normalmente. Compare com o cenário de perd
 **Legenda:** 🟥 HTTP/1.1 · 🟦 HTTP/2 · 🟩 HTTP/3
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#dd2e44, #2f80ed, #2e9e4f"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#d63a3a, #2f7fc4, #1f9a5a"}}}}%%
 %% legenda: HTTP/1.1 | HTTP/2 | HTTP/3
 xychart-beta
   title "Recursos recebidos ao longo do tempo: Perda: só um fluxo espera"
@@ -1589,7 +1589,7 @@ flowchart LR
 **Legenda:** 🟥 HTTP/1.1 · 🟦 HTTP/2 · 🟩 HTTP/3
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#dd2e44, #2f80ed, #2e9e4f"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#d63a3a, #2f7fc4, #1f9a5a"}}}}%%
 %% legenda: HTTP/1.1 | HTTP/2 | HTTP/3
 xychart-beta
   title "Recursos recebidos ao longo do tempo: UDP bloqueado: volta ao HTTP/2"

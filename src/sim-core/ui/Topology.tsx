@@ -3,8 +3,9 @@ import type { Message, Trace } from '../types';
 import { timeAt } from '../trace';
 import type { TopoNode, TopologyDef } from './module';
 import { messageProgress } from './playback';
+import { paint } from './paint';
 
-const OUTLINE = { stroke: '#0B2447', strokeWidth: '4px', paintOrder: 'stroke', strokeLinejoin: 'round' } as const;
+const OUTLINE = { stroke: 'var(--bg)', strokeWidth: '4px', paintOrder: 'stroke', strokeLinejoin: 'round' } as const;
 const NODE_W = 128;
 const NODE_H = 44;
 // Largura do nó: a informada ou, se o texto não couber (nome a 15 px e subtítulo a 12 px, ambos monoespaçados), a que o texto pede.
@@ -101,7 +102,7 @@ export const Topology = forwardRef<HTMLDivElement, Props>(function Topology({ de
           );
         })}
         {latest && (
-          <polyline points={path(routePoints(def, latest))} fill="none" style={{ stroke: latest.color, strokeWidth: '4px', opacity: 0.35, strokeLinecap: 'round', strokeLinejoin: 'round' }} />
+          <polyline points={path(routePoints(def, latest))} fill="none" style={{ stroke: paint(latest.color), strokeWidth: '4px', opacity: 0.35, strokeLinecap: 'round', strokeLinejoin: 'round' }} />
         )}
         {def.nodes.map((n) => {
           const ev = lastEv.get(n.key);
@@ -167,9 +168,9 @@ export const Topology = forwardRef<HTMLDivElement, Props>(function Topology({ de
                   ✕
                 </text>
               ) : (
-                <circle cx={q.x} cy={q.y} r={7} style={{ fill: m.color, stroke: '#0B2447', strokeWidth: '2px' }} />
+                <circle cx={q.x} cy={q.y} r={7} style={{ fill: paint(m.color), stroke: 'var(--bg)', strokeWidth: '2px' }} />
               )}
-              <text x={q.x} y={q.y - 12} textAnchor="middle" className="seg-label" style={{ fill: m.color, ...OUTLINE }}>
+              <text x={q.x} y={q.y - 12} textAnchor="middle" className="seg-label" style={{ fill: paint(m.color), ...OUTLINE }}>
                 {label}
               </text>
             </g>

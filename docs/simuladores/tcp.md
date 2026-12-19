@@ -197,7 +197,7 @@ Os gráficos abaixo mostram a cwnd ao longo do tempo. Os valores vêm do **próp
 **Legenda:** 🟥 cwnd · 🟧 ssthresh
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#dd2e44, #f4900c"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#d63a3a, #c96a12"}}}}%%
 %% legenda: cwnd | ssthresh
 xychart-beta
   title "Slow start e congestion avoidance (cenário Slow start)"
@@ -212,7 +212,7 @@ xychart-beta
 **Legenda:** 🟥 Fast retransmit (3 ACKs duplicados) · 🟦 Timeout (RTO)
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#dd2e44, #2f80ed"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#d63a3a, #2f7fc4"}}}}%%
 %% legenda: Fast retransmit (3 ACKs duplicados) | Timeout (RTO)
 xychart-beta
   title "Uma perda: fast retransmit contra timeout"
@@ -227,7 +227,7 @@ xychart-beta
 **Legenda:** 🟥 Sem SACK · 🟩 Com SACK
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#dd2e44, #2e9e4f"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#d63a3a, #1f9a5a"}}}}%%
 %% legenda: Sem SACK | Com SACK
 xychart-beta
   title "Várias perdas na mesma janela: sem SACK e com SACK"
@@ -449,7 +449,7 @@ Veja a aba Janela (cwnd). Repare também que os ACKs voltam espaçados e cadenci
 **Legenda:** 🟥 cwnd (janela de congestionamento) · 🟧 ssthresh
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#dd2e44, #f4900c"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#d63a3a, #c96a12"}}}}%%
 %% legenda: cwnd (janela de congestionamento) | ssthresh
 xychart-beta
   title "Janela de congestionamento: Slow start"
@@ -570,7 +570,7 @@ No gráfico, a cwnd cai à metade em vez de voltar a 1.
 **Legenda:** 🟥 cwnd (janela de congestionamento) · 🟧 ssthresh · 🟦 rwnd (janela do receptor)
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#dd2e44, #f4900c, #2f80ed"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#d63a3a, #c96a12, #2f7fc4"}}}}%%
 %% legenda: cwnd (janela de congestionamento) | ssthresh | rwnd (janela do receptor)
 xychart-beta
   title "Janela de congestionamento: Fast retransmit"
@@ -674,7 +674,7 @@ Depois do timeout, a cwnd volta a 1 e o RTO dobra. Compare o tempo gasto com o d
 **Legenda:** 🟥 cwnd (janela de congestionamento) · 🟧 ssthresh
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#dd2e44, #f4900c"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#d63a3a, #c96a12"}}}}%%
 %% legenda: cwnd (janela de congestionamento) | ssthresh
 xychart-beta
   title "Janela de congestionamento: Timeout (RTO)"
@@ -749,7 +749,7 @@ Compare com rwnd = 16 e veja a diferença no tempo total.
 **Legenda:** 🟥 cwnd (janela de congestionamento) · 🟧 ssthresh · 🟦 rwnd (janela do receptor)
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#dd2e44, #f4900c, #2f80ed"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#d63a3a, #c96a12, #2f7fc4"}}}}%%
 %% legenda: cwnd (janela de congestionamento) | ssthresh | rwnd (janela do receptor)
 xychart-beta
   title "Janela de congestionamento: Janela do receptor"
@@ -851,7 +851,7 @@ Troque a semente para ver outras sequências de perdas com a mesma taxa.
 **Legenda:** 🟥 cwnd (janela de congestionamento) · 🟧 ssthresh
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#dd2e44, #f4900c"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#d63a3a, #c96a12"}}}}%%
 %% legenda: cwnd (janela de congestionamento) | ssthresh
 xychart-beta
   title "Janela de congestionamento: Perdas aleatórias"
@@ -977,7 +977,7 @@ O fast retransmit repõe o #5; o ACK parcial revela o #7, que leva mais um RTT; 
 **Legenda:** 🟥 cwnd (janela de congestionamento) · 🟧 ssthresh · 🟦 rwnd (janela do receptor)
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#dd2e44, #f4900c, #2f80ed"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#d63a3a, #c96a12, #2f7fc4"}}}}%%
 %% legenda: cwnd (janela de congestionamento) | ssthresh | rwnd (janela do receptor)
 xychart-beta
   title "Janela de congestionamento: Várias perdas sem SACK"
@@ -1084,7 +1084,7 @@ O emissor sabe exatamente o que falta e repõe os três buracos juntos, em cerca
 **Legenda:** 🟥 cwnd (janela de congestionamento) · 🟧 ssthresh · 🟦 rwnd (janela do receptor)
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#dd2e44, #f4900c, #2f80ed"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#d63a3a, #c96a12, #2f7fc4"}}}}%%
 %% legenda: cwnd (janela de congestionamento) | ssthresh | rwnd (janela do receptor)
 xychart-beta
   title "Janela de congestionamento: Várias perdas com SACK"
@@ -1196,7 +1196,7 @@ Não há perda aleatória: a perda vem da própria rede. Quando a janela passa d
 **Legenda:** 🟥 cwnd (janela de congestionamento) · 🟧 ssthresh
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#dd2e44, #f4900c"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#d63a3a, #c96a12"}}}}%%
 %% legenda: cwnd (janela de congestionamento) | ssthresh
 xychart-beta
   title "Janela de congestionamento: Download de arquivo"
@@ -1387,7 +1387,7 @@ Cada perda corta a janela, que nunca chega a encher o enlace. A vazão fica muit
 **Legenda:** 🟥 cwnd (janela de congestionamento) · 🟧 ssthresh
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#dd2e44, #f4900c"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#d63a3a, #c96a12"}}}}%%
 %% legenda: cwnd (janela de congestionamento) | ssthresh
 xychart-beta
   title "Janela de congestionamento: Download com perdas"
@@ -1606,7 +1606,7 @@ No máximo 16 kB chegam por RTT: cerca de 1,3 Mbps. A rede está quase ociosa, e
 **Legenda:** 🟥 cwnd (janela de congestionamento) · 🟧 ssthresh · 🟦 rwnd (janela do receptor)
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#dd2e44, #f4900c, #2f80ed"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#d63a3a, #c96a12, #2f7fc4"}}}}%%
 %% legenda: cwnd (janela de congestionamento) | ssthresh | rwnd (janela do receptor)
 xychart-beta
   title "Janela de congestionamento: Download limitado pela janela"
@@ -1796,7 +1796,7 @@ O primeiro byte só chega 400 ms depois do início, e o slow start ainda precisa
 **Legenda:** 🟥 cwnd (janela de congestionamento) · 🟧 ssthresh
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#dd2e44, #f4900c"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#d63a3a, #c96a12"}}}}%%
 %% legenda: cwnd (janela de congestionamento) | ssthresh
 xychart-beta
   title "Janela de congestionamento: Download com RTT alto"
@@ -1879,7 +1879,7 @@ Veja a aba Resultados.
 **Legenda:** 🟥 cwnd (janela de congestionamento) · 🟧 ssthresh
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#dd2e44, #f4900c"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#d63a3a, #c96a12"}}}}%%
 %% legenda: cwnd (janela de congestionamento) | ssthresh
 xychart-beta
   title "Janela de congestionamento: TCP x UDP: 10% de perda"
@@ -2003,7 +2003,7 @@ Sem perdas, mas com 15% dos pacotes atrasados na rede. O **TCP** reordena no buf
 **Legenda:** 🟥 cwnd (janela de congestionamento) · 🟧 ssthresh · 🟦 rwnd (janela do receptor)
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#dd2e44, #f4900c, #2f80ed"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#d63a3a, #c96a12, #2f7fc4"}}}}%%
 %% legenda: cwnd (janela de congestionamento) | ssthresh | rwnd (janela do receptor)
 xychart-beta
   title "Janela de congestionamento: TCP x UDP: reordenação"

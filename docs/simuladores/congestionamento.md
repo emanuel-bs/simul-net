@@ -143,7 +143,7 @@ Os gráficos abaixo mostram quanto da banda do enlace cada algoritmo usa ao long
 **Legenda:** 🟥 Reno · 🟦 CUBIC · 🟩 BBR · ⬛ capacidade do enlace
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#dd2e44, #2f80ed, #2e9e4f, #24292f"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#d63a3a, #2f7fc4, #1f9a5a, #5d7491"}}}}%%
 %% legenda: Reno | CUBIC | BBR | Capacidade do enlace
 xychart-beta
   title "Caminho longo e largo: 50 Mbit/s, RTT de 200 ms, fila rasa"
@@ -160,7 +160,7 @@ xychart-beta
 **Legenda:** 🟥 Reno · 🟦 CUBIC · 🟩 BBR · ⬛ capacidade do enlace
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#dd2e44, #2f80ed, #2e9e4f, #24292f"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#d63a3a, #2f7fc4, #1f9a5a, #5d7491"}}}}%%
 %% legenda: Reno | CUBIC | BBR | Capacidade do enlace
 xychart-beta
   title "A capacidade dobra aos 15 s: 20 para 40 Mbit/s, RTT de 50 ms"
@@ -177,7 +177,7 @@ xychart-beta
 **Legenda:** 🟥 Reno · 🟦 CUBIC · 🟩 BBR · ⬛ capacidade do enlace
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#dd2e44, #2f80ed, #2e9e4f, #24292f"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#d63a3a, #2f7fc4, #1f9a5a, #5d7491"}}}}%%
 %% legenda: Reno | CUBIC | BBR | Capacidade do enlace
 xychart-beta
   title "Perda aleatória de 1%: 20 Mbit/s, RTT de 50 ms"
@@ -339,7 +339,7 @@ Repita o ciclo na aba Janela e fila: é o dente de serra clássico, com o enlace
 **Legenda:** 🟥 janela de congestionamento (cwnd) do Reno/NewReno · 🟧 BDP (83 segm.) · ⬛ BDP mais fila (166 segm.), o limite antes da perda
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#dd2e44, #f4900c, #24292f"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#d63a3a, #c96a12, #5d7491"}}}}%%
 %% legenda: cwnd (Reno/NewReno) | BDP (83 segm.) | BDP mais fila (166 segm.)
 xychart-beta
   title "Janela: 20 Mbit/s, RTT de 50 ms, fila de 83 segm."
@@ -506,7 +506,7 @@ Com IW = 1, o slow start precisa de mais rodadas para chegar ao BDP. Compare com
 **Legenda:** 🟥 janela de congestionamento (cwnd) do Reno/NewReno · 🟧 BDP (83 segm.) · ⬛ BDP mais fila (166 segm.), o limite antes da perda
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#dd2e44, #f4900c, #24292f"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#d63a3a, #c96a12, #5d7491"}}}}%%
 %% legenda: cwnd (Reno/NewReno) | BDP (83 segm.) | BDP mais fila (166 segm.)
 xychart-beta
   title "Janela: 20 Mbit/s, RTT de 50 ms, fila de 83 segm."
@@ -670,7 +670,7 @@ Com fila de 1/4 do BDP, a perda chega cedo e a janela cai a metade de um valor p
 **Legenda:** 🟥 janela de congestionamento (cwnd) do Reno/NewReno · 🟧 BDP (83 segm.) · ⬛ BDP mais fila (104 segm.), o limite antes da perda
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#dd2e44, #f4900c, #24292f"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#d63a3a, #c96a12, #5d7491"}}}}%%
 %% legenda: cwnd (Reno/NewReno) | BDP (83 segm.) | BDP mais fila (104 segm.)
 xychart-beta
   title "Janela: 20 Mbit/s, RTT de 50 ms, fila de 21 segm."
@@ -854,7 +854,7 @@ Veja a aba Vazão e atraso: o atraso de fila é a consequência de um algoritmo 
 **Legenda:** 🟥 janela de congestionamento (cwnd) do Reno/NewReno · 🟧 BDP (83 segm.) · ⬛ BDP mais fila (416 segm.), o limite antes da perda
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#dd2e44, #f4900c, #24292f"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#d63a3a, #c96a12, #5d7491"}}}}%%
 %% legenda: cwnd (Reno/NewReno) | BDP (83 segm.) | BDP mais fila (416 segm.)
 xychart-beta
   title "Janela: 20 Mbit/s, RTT de 50 ms, fila de 333 segm."
@@ -990,7 +990,7 @@ A vazão cai a poucos Mbit/s num enlace de 20 Mbit/s: é o comportamento descrit
 **Legenda:** 🟥 janela de congestionamento (cwnd) do Reno/NewReno · 🟧 BDP (83 segm.) · ⬛ BDP mais fila (166 segm.), o limite antes da perda
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#dd2e44, #f4900c, #24292f"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#d63a3a, #c96a12, #5d7491"}}}}%%
 %% legenda: cwnd (Reno/NewReno) | BDP (83 segm.) | BDP mais fila (166 segm.)
 xychart-beta
   title "Janela: 20 Mbit/s, RTT de 50 ms, fila de 83 segm."
@@ -1279,7 +1279,7 @@ No primeiro estouro da fila, várias perdas ocorrem na mesma janela. Sem SACK, o
 **Legenda:** 🟥 janela de congestionamento (cwnd) do Reno/NewReno · 🟧 BDP (83 segm.) · ⬛ BDP mais fila (166 segm.), o limite antes da perda
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#dd2e44, #f4900c, #24292f"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#d63a3a, #c96a12, #5d7491"}}}}%%
 %% legenda: cwnd (Reno/NewReno) | BDP (83 segm.) | BDP mais fila (166 segm.)
 xychart-beta
   title "Janela: 20 Mbit/s, RTT de 50 ms, fila de 83 segm."
@@ -1455,7 +1455,7 @@ O BDP é de mais de 800 segmentos e a fila é de 1/4 do BDP. Depois da perda, a 
 **Legenda:** 🟥 janela de congestionamento (cwnd) do Reno/NewReno · 🟧 BDP (833 segm.) · ⬛ BDP mais fila (1041 segm.), o limite antes da perda
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#dd2e44, #f4900c, #24292f"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#d63a3a, #c96a12, #5d7491"}}}}%%
 %% legenda: cwnd (Reno/NewReno) | BDP (833 segm.) | BDP mais fila (1041 segm.)
 xychart-beta
   title "Janela: 50 Mbit/s, RTT de 200 ms, fila de 208 segm."
@@ -1607,7 +1607,7 @@ Observe na coluna Fase da painel de estado as regiões: côncava (abaixo do Wmax
 **Legenda:** 🟦 janela de congestionamento (cwnd) do CUBIC · 🟧 BDP (83 segm.) · ⬛ BDP mais fila (166 segm.), o limite antes da perda
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#2f80ed, #f4900c, #24292f"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#2f7fc4, #c96a12, #5d7491"}}}}%%
 %% legenda: cwnd (CUBIC) | BDP (83 segm.) | BDP mais fila (166 segm.)
 xychart-beta
   title "Janela: 20 Mbit/s, RTT de 50 ms, fila de 83 segm."
@@ -1773,7 +1773,7 @@ Compare com o cenário equivalente do Reno ou use o modo Comparação.
 **Legenda:** 🟦 janela de congestionamento (cwnd) do CUBIC · 🟧 BDP (833 segm.) · ⬛ BDP mais fila (1041 segm.), o limite antes da perda
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#2f80ed, #f4900c, #24292f"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#2f7fc4, #c96a12, #5d7491"}}}}%%
 %% legenda: cwnd (CUBIC) | BDP (833 segm.) | BDP mais fila (1041 segm.)
 xychart-beta
   title "Janela: 50 Mbit/s, RTT de 200 ms, fila de 208 segm."
@@ -1951,7 +1951,7 @@ Procure a fase "região Reno-friendly".
 **Legenda:** 🟦 janela de congestionamento (cwnd) do CUBIC · 🟧 BDP (17 segm.) · ⬛ BDP mais fila (34 segm.), o limite antes da perda
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#2f80ed, #f4900c, #24292f"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#2f7fc4, #c96a12, #5d7491"}}}}%%
 %% legenda: cwnd (CUBIC) | BDP (17 segm.) | BDP mais fila (34 segm.)
 xychart-beta
   title "Janela: 10 Mbit/s, RTT de 20 ms, fila de 17 segm."
@@ -2206,7 +2206,7 @@ Como o Reno, o CUBIC só reage à perda. Com 4 BDP de fila, ele enche o buffer e
 **Legenda:** 🟦 janela de congestionamento (cwnd) do CUBIC · 🟧 BDP (83 segm.) · ⬛ BDP mais fila (416 segm.), o limite antes da perda
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#2f80ed, #f4900c, #24292f"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#2f7fc4, #c96a12, #5d7491"}}}}%%
 %% legenda: cwnd (CUBIC) | BDP (83 segm.) | BDP mais fila (416 segm.)
 xychart-beta
   title "Janela: 20 Mbit/s, RTT de 50 ms, fila de 333 segm."
@@ -2353,7 +2353,7 @@ O CUBIC reduz a janela em 30% (β = 0,7) a cada perda, menos que os 50% do Reno,
 **Legenda:** 🟦 janela de congestionamento (cwnd) do CUBIC · 🟧 BDP (83 segm.) · ⬛ BDP mais fila (166 segm.), o limite antes da perda
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#2f80ed, #f4900c, #24292f"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#2f7fc4, #c96a12, #5d7491"}}}}%%
 %% legenda: cwnd (CUBIC) | BDP (83 segm.) | BDP mais fila (166 segm.)
 xychart-beta
   title "Janela: 20 Mbit/s, RTT de 50 ms, fila de 83 segm."
@@ -2634,7 +2634,7 @@ Aos 10 s o enlace passa a 40 Mbit/s. A janela, que estava na região côncava, u
 **Legenda:** 🟦 janela de congestionamento (cwnd) do CUBIC · 🟧 BDP (83 segm.) · ⬛ BDP mais fila (166 segm.), o limite antes da perda
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#2f80ed, #f4900c, #24292f"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#2f7fc4, #c96a12, #5d7491"}}}}%%
 %% legenda: cwnd (CUBIC) | BDP (83 segm.) | BDP mais fila (166 segm.)
 xychart-beta
   title "Janela: 20 Mbit/s, RTT de 50 ms, fila de 83 segm., a capacidade dobra aos 10 s"
@@ -2811,7 +2811,7 @@ Observe que a fila quase não existe: a vazão fica na capacidade com o RTT pert
 **Legenda:** 🟩 limite de dados em voo (cwnd) do BBR · 🟧 BDP (83 segm.) · ⬛ BDP mais fila (166 segm.), o limite antes da perda
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#2e9e4f, #f4900c, #24292f"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#1f9a5a, #c96a12, #5d7491"}}}}%%
 %% legenda: cwnd (limite de dados em voo) | BDP (83 segm.) | BDP mais fila (166 segm.)
 xychart-beta
   title "Janela: 20 Mbit/s, RTT de 50 ms, fila de 83 segm."
@@ -3042,7 +3042,7 @@ O mesmo caminho em que o Reno e o CUBIC enchem 4 BDP de fila. O BBR limita os da
 **Legenda:** 🟩 limite de dados em voo (cwnd) do BBR · 🟧 BDP (83 segm.) · ⬛ BDP mais fila (416 segm.), o limite antes da perda
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#2e9e4f, #f4900c, #24292f"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#1f9a5a, #c96a12, #5d7491"}}}}%%
 %% legenda: cwnd (limite de dados em voo) | BDP (83 segm.) | BDP mais fila (416 segm.)
 xychart-beta
   title "Janela: 20 Mbit/s, RTT de 50 ms, fila de 333 segm."
@@ -3272,7 +3272,7 @@ Com fila de 1/4 do BDP, o Reno perde utilização. O BBR mantém o enlace cheio,
 **Legenda:** 🟩 limite de dados em voo (cwnd) do BBR · 🟧 BDP (83 segm.) · ⬛ BDP mais fila (104 segm.), o limite antes da perda
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#2e9e4f, #f4900c, #24292f"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#1f9a5a, #c96a12, #5d7491"}}}}%%
 %% legenda: cwnd (limite de dados em voo) | BDP (83 segm.) | BDP mais fila (104 segm.)
 xychart-beta
   title "Janela: 20 Mbit/s, RTT de 50 ms, fila de 21 segm."
@@ -3502,7 +3502,7 @@ Com 1% de perda aleatória, o BBR continua perto da capacidade, porque perdas ab
 **Legenda:** 🟩 limite de dados em voo (cwnd) do BBR · 🟧 BDP (83 segm.) · ⬛ BDP mais fila (166 segm.), o limite antes da perda
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#2e9e4f, #f4900c, #24292f"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#1f9a5a, #c96a12, #5d7491"}}}}%%
 %% legenda: cwnd (limite de dados em voo) | BDP (83 segm.) | BDP mais fila (166 segm.)
 xychart-beta
   title "Janela: 20 Mbit/s, RTT de 50 ms, fila de 83 segm."
@@ -3736,7 +3736,7 @@ O modelo do simulador é simplificado: o BBR real também aplica um limite de cu
 **Legenda:** 🟩 limite de dados em voo (cwnd) do BBR · 🟧 BDP (83 segm.) · ⬛ BDP mais fila (166 segm.), o limite antes da perda
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#2e9e4f, #f4900c, #24292f"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#1f9a5a, #c96a12, #5d7491"}}}}%%
 %% legenda: cwnd (limite de dados em voo) | BDP (83 segm.) | BDP mais fila (166 segm.)
 xychart-beta
   title "Janela: 20 Mbit/s, RTT de 50 ms, fila de 83 segm."
@@ -3964,7 +3964,7 @@ Aos 10 s o enlace dobra de capacidade. O BBR só descobre isso na próxima sonda
 **Legenda:** 🟩 limite de dados em voo (cwnd) do BBR · 🟧 BDP (83 segm.) · ⬛ BDP mais fila (166 segm.), o limite antes da perda
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#2e9e4f, #f4900c, #24292f"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#1f9a5a, #c96a12, #5d7491"}}}}%%
 %% legenda: cwnd (limite de dados em voo) | BDP (83 segm.) | BDP mais fila (166 segm.)
 xychart-beta
   title "Janela: 20 Mbit/s, RTT de 50 ms, fila de 83 segm., a capacidade dobra aos 10 s"
@@ -4194,7 +4194,7 @@ Aos 10 s o enlace cai à metade. O BBR ainda lembra a banda antiga (a estimativa
 **Legenda:** 🟩 limite de dados em voo (cwnd) do BBR · 🟧 BDP (83 segm.) · ⬛ BDP mais fila (166 segm.), o limite antes da perda
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#2e9e4f, #f4900c, #24292f"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#1f9a5a, #c96a12, #5d7491"}}}}%%
 %% legenda: cwnd (limite de dados em voo) | BDP (83 segm.) | BDP mais fila (166 segm.)
 xychart-beta
   title "Janela: 20 Mbit/s, RTT de 50 ms, fila de 83 segm., a capacidade cai à metade aos 10 s"
@@ -4391,7 +4391,7 @@ Os fluxos não competem entre si: cada um enxerga o gargalo para si.
 **Legenda:** 🟥 Reno · 🟦 CUBIC · 🟩 BBR · ⬛ capacidade do enlace
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#dd2e44, #2f80ed, #2e9e4f, #24292f"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#d63a3a, #2f7fc4, #1f9a5a, #5d7491"}}}}%%
 %% legenda: Reno | CUBIC | BBR | Capacidade do enlace
 xychart-beta
   title "Vazão: 20 Mbit/s, RTT de 50 ms"
@@ -4627,7 +4627,7 @@ O Reno e o CUBIC tratam toda perda como congestionamento e ficam com uma fraçã
 **Legenda:** 🟥 Reno · 🟦 CUBIC · 🟩 BBR · ⬛ capacidade do enlace
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#dd2e44, #2f80ed, #2e9e4f, #24292f"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#d63a3a, #2f7fc4, #1f9a5a, #5d7491"}}}}%%
 %% legenda: Reno | CUBIC | BBR | Capacidade do enlace
 xychart-beta
   title "Vazão: 20 Mbit/s, RTT de 50 ms"
@@ -4880,7 +4880,7 @@ Mesma vazão para os três, mas o RTT médio do Reno e do CUBIC é muito maior q
 **Legenda:** 🟥 Reno · 🟦 CUBIC · 🟩 BBR · ⬛ capacidade do enlace
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#dd2e44, #2f80ed, #2e9e4f, #24292f"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#d63a3a, #2f7fc4, #1f9a5a, #5d7491"}}}}%%
 %% legenda: Reno | CUBIC | BBR | Capacidade do enlace
 xychart-beta
   title "Vazão: 20 Mbit/s, RTT de 50 ms"
@@ -5097,7 +5097,7 @@ Com pouca fila, o Reno perde utilização; o CUBIC e o BBR perdem pouco. Veja a 
 **Legenda:** 🟥 Reno · 🟦 CUBIC · 🟩 BBR · ⬛ capacidade do enlace
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#dd2e44, #2f80ed, #2e9e4f, #24292f"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#d63a3a, #2f7fc4, #1f9a5a, #5d7491"}}}}%%
 %% legenda: Reno | CUBIC | BBR | Capacidade do enlace
 xychart-beta
   title "Vazão: 20 Mbit/s, RTT de 50 ms"
@@ -5344,7 +5344,7 @@ Fila de 1/4 do BDP em um caminho de BDP grande: onde o Reno se recupera mais dev
 **Legenda:** 🟥 Reno · 🟦 CUBIC · 🟩 BBR · ⬛ capacidade do enlace
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#dd2e44, #2f80ed, #2e9e4f, #24292f"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#d63a3a, #2f7fc4, #1f9a5a, #5d7491"}}}}%%
 %% legenda: Reno | CUBIC | BBR | Capacidade do enlace
 xychart-beta
   title "Vazão: 50 Mbit/s, RTT de 200 ms"
@@ -5573,7 +5573,7 @@ Cada algoritmo descobre a banda nova do seu jeito: o Reno por +1 segmento por RT
 **Legenda:** 🟥 Reno · 🟦 CUBIC · 🟩 BBR · ⬛ capacidade do enlace
 
 ```mermaid
-%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#dd2e44, #2f80ed, #2e9e4f, #24292f"}}}}%%
+%%{init: {"xyChart": {"width": 900, "height": 560}, "themeVariables": {"xyChart": {"plotColorPalette": "#d63a3a, #2f7fc4, #1f9a5a, #5d7491"}}}}%%
 %% legenda: Reno | CUBIC | BBR | Capacidade do enlace
 xychart-beta
   title "Vazão: 20 Mbit/s, RTT de 50 ms, a capacidade dobra aos 10 s"

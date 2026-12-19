@@ -69,7 +69,7 @@ describe('página de documentação (Markdown e Mermaid)', () => {
     // o Mermaid usa as cores padrão (como no GitHub) e roda em modo estrito
     const cfg = initialize.mock.calls[0][0] as { securityLevel: string; theme: string };
     expect(cfg.securityLevel).toBe('strict');
-    expect(['default', 'dark']).toContain(cfg.theme);
+    expect(['base', 'dark']).toContain(cfg.theme);
   }, 60000);
 
   it('o índice lateral leva ao título correspondente', async () => {

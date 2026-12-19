@@ -2,8 +2,9 @@ import { forwardRef, type CSSProperties } from 'react';
 import type { Message } from '../types';
 import type { LadderLayout } from './ladder-layout';
 import { messageProgress } from './playback';
+import { paint } from './paint';
 
-const OUTLINE = { stroke: '#0B2447', strokeWidth: '4px', paintOrder: 'stroke', strokeLinejoin: 'round' } as const;
+const OUTLINE = { stroke: 'var(--bg)', strokeWidth: '4px', paintOrder: 'stroke', strokeLinejoin: 'round' } as const;
 
 /** Zoom 1 ajusta o diagrama ao painel; acima disso ele cresce e a área rola; abaixo, encolhe e centraliza. */
 export const ZOOM_STEPS = [0.5, 0.65, 0.8, 1, 1.25, 1.5, 2];
@@ -96,21 +97,21 @@ export const Ladder = forwardRef<HTMLDivElement, Props>(function Ladder({ layout
                 }
               }}
             >
-              <line x1={xa} y1={y1} x2={x} y2={yy} style={{ stroke: m.color, strokeWidth: m.enc ? '2.4px' : '2px' }} />
-              {p.done && !m.lost && <polygon points="0,0 -9,-4 -9,4" transform={`translate(${x},${yy}) rotate(${ang})`} style={{ fill: m.color }} />}
+              <line x1={xa} y1={y1} x2={x} y2={yy} style={{ stroke: paint(m.color), strokeWidth: m.enc ? '2.4px' : '2px' }} />
+              {p.done && !m.lost && <polygon points="0,0 -9,-4 -9,4" transform={`translate(${x},${yy}) rotate(${ang})`} style={{ fill: paint(m.color) }} />}
               {p.done && m.lost && (
                 <text x={x} y={yy + 9} textAnchor="middle" className="seg-label" style={{ fill: 'var(--red)', fontSize: '15px' }}>
                   ✕
                 </text>
               )}
-              <text x={fx} y={fy - 7} textAnchor="middle" className="seg-label" style={{ fill: m.color, ...OUTLINE }}>
+              <text x={fx} y={fy - 7} textAnchor="middle" className="seg-label" style={{ fill: paint(m.color), ...OUTLINE }}>
                 {label}
               </text>
               <line x1={xa} y1={y1} x2={xb} y2={y2} stroke="transparent" strokeWidth={10} />
               {m.enc && (
                 <g transform={`translate(${fx - 5},${fy + 4})`} aria-hidden="true">
-                  <rect x={0} y={5} width={10} height={8} rx={1.5} style={{ fill: m.color }} />
-                  <path d="M2 5 V3 a3 3 0 0 1 6 0 V5" fill="none" style={{ stroke: m.color, strokeWidth: '1.6px' }} />
+                  <rect x={0} y={5} width={10} height={8} rx={1.5} style={{ fill: paint(m.color) }} />
+                  <path d="M2 5 V3 a3 3 0 0 1 6 0 V5" fill="none" style={{ stroke: paint(m.color), strokeWidth: '1.6px' }} />
                 </g>
               )}
             </g>

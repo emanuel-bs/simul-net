@@ -69,7 +69,7 @@ export function DocPage() {
       )}
       {markdown && (
         <div className="grid gap-8 lg:grid-cols-[16rem_minmax(0,1fr)]">
-          <nav aria-label="Nesta página" className="text-base lg:sticky lg:top-4 lg:max-h-[calc(100vh-2rem)] lg:self-start lg:overflow-y-auto">
+          <nav aria-label="Nesta página" className="text-base lg:sticky lg:top-[calc(var(--header-h,0px)+1rem)] lg:max-h-[calc(100vh-var(--header-h,0px)-2rem)] lg:self-start lg:overflow-y-auto">
             <p className="mb-2 font-bold">Nesta página</p>
             <ul className="space-y-1">
               {toc.map((h) => (

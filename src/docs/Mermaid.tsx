@@ -60,6 +60,39 @@ const TALL = 600;
 
 const isPacket = (code: string) => /(^|\n)\s*packet(-beta)?(\s|$)/.test(code);
 
+// Variáveis do tema "base" do Mermaid na paleta UnB (as demais cores o Mermaid deriva destas).
+const UNB = {
+  fontFamily: 'inherit',
+  background: '#ffffff',
+  primaryColor: '#e8eff7',
+  primaryBorderColor: '#003366',
+  primaryTextColor: '#0c2340',
+  secondaryColor: '#e6f2eb',
+  secondaryBorderColor: '#006633',
+  secondaryTextColor: '#0c2340',
+  tertiaryColor: '#f5f8fc',
+  tertiaryBorderColor: '#c8d5e5',
+  tertiaryTextColor: '#0c2340',
+  lineColor: '#4a5d78',
+  edgeLabelBackground: '#ffffff',
+  textColor: '#0c2340',
+  noteBkgColor: '#fdf3e7',
+  noteBorderColor: '#a8500a',
+  noteTextColor: '#0c2340',
+  actorBkg: '#e8eff7',
+  actorBorder: '#003366',
+  actorTextColor: '#003366',
+  signalColor: '#0c2340',
+  signalTextColor: '#0c2340',
+  labelBoxBkgColor: '#e8eff7',
+  labelBoxBorderColor: '#003366',
+  labelTextColor: '#0c2340',
+  loopTextColor: '#0c2340',
+  activationBkgColor: '#e6f2eb',
+  activationBorderColor: '#006633',
+  sequenceNumberColor: '#ffffff',
+};
+
 const isDark = () => document.documentElement.classList.contains('dark');
 
 // O Mermaid guarda a configuração em um estado global: os diagramas são desenhados um de cada vez.
@@ -70,8 +103,10 @@ async function draw(id: string, code: string, dark: boolean): Promise<string> {
   mermaid.initialize({
     startOnLoad: false,
     securityLevel: 'strict',
-    // Cores padrão do Mermaid, as mesmas que o GitHub mostra no Markdown (tema claro ou escuro).
-    theme: dark ? 'dark' : 'default',
+    // Tema claro: paleta UnB do portal (azul #003366, verde #006633, painel #e8eff7). Tema escuro: o escuro padrão do Mermaid.
+    // As cores ficam só no site: o Markdown não as grava, e o GitHub e a wiki seguem com as cores padrão deles.
+    theme: dark ? 'dark' : 'base',
+    ...(dark ? {} : { themeVariables: UNB }),
     fontFamily: 'inherit',
     // Tamanho natural do diagrama: o texto mantém o tamanho legível e, se o desenho for mais largo que a página, o contêiner rola na horizontal.
     flowchart: { useMaxWidth: false },

@@ -12,6 +12,7 @@ import { milestoneIndex, nextStep, stateAt, visibleLog, visibleMessages } from '
 import { changedControls, scenarioParams } from './scenarios';
 import { usePlayer, TOPO_SLOW } from './usePlayer';
 import './simnet.css';
+import { paint } from './paint';
 
 const DEFAULT_INSPECTOR = (
   <div className="muted-txt">
@@ -423,7 +424,7 @@ function Bench({ def }: Props) {
                   { color: 'var(--blue)', label: 'dados do canal' },
                   { color: 'var(--red)', label: 'falha, aviso ou recusa' },
                 ]).map((l) => (
-                  <span key={l.label} className="legend-item"><span className="legend-dot" style={{ background: l.color }} />{l.label}</span>
+                  <span key={l.label} className="legend-item"><span className="legend-dot" style={{ background: paint(l.color) }} />{l.label}</span>
                 ))}
               </div>
               <div className="zoom-bar" role="group" aria-label="Zoom do diagrama">
@@ -652,7 +653,7 @@ function Bench({ def }: Props) {
                           <td>{m.proto}</td>
                           <td>{m.len}</td>
                           <td>
-                            <span className="dot-type" style={{ background: m.color }} />
+                            <span className="dot-type" style={{ background: paint(m.color) }} />
                             {m.info || m.label}
                           </td>
                         </tr>

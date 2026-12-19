@@ -20,7 +20,7 @@ describe('gráficos da documentação: módulo comum', () => {
     const md = grafico({ titulo: 'T', x: 'X', y: 'Y', de: 0, ate: 10 }, [{ nome: 'A', cor: COR.vermelho, v: [1, 2] }, { nome: 'B', cor: COR.verde, v: [2, 3] }]);
     expect(md).toContain('**Legenda:** 🟥 A · 🟩 B');
     expect(md).toContain('%% legenda: A | B');
-    expect(md).toContain('"plotColorPalette": "#dd2e44, #2e9e4f"');
+    expect(md).toContain('"plotColorPalette": "#d63a3a, #1f9a5a"');
     expect(linhasDe(md)).toEqual([[1, 2], [2, 3]]);
   });
 });

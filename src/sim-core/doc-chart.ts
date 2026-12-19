@@ -2,14 +2,19 @@
 // Cada gráfico traz o comentário "%% legenda: a | b | c": o site desenha a legenda dentro da figura (src/docs/Mermaid.tsx)
 // e a linha "Legenda:" em texto, que o site oculta, serve ao GitHub e à wiki.
 
-/** Cores das linhas, cada uma com o quadrado de emoji do mesmo matiz (usado na legenda em texto). */
+/**
+ * Cores das linhas, cada uma com o quadrado de emoji do mesmo matiz (usado na legenda em texto).
+ * A cor fica gravada no Markdown, que aparece no site, no GitHub e na wiki, em tema claro ou escuro: por isso são tons
+ * médios, próximos da paleta UnB do portal, com contraste de pelo menos 3:1 tanto sobre branco quanto sobre o fundo
+ * escuro do GitHub (#0d1117). A linha "preto" (capacidade, limites) é um cinza-azulado, que não some no tema escuro.
+ */
 export const COR = {
-  vermelho: { cor: '#dd2e44', emoji: '🟥' },
-  azul: { cor: '#2f80ed', emoji: '🟦' },
-  verde: { cor: '#2e9e4f', emoji: '🟩' },
-  laranja: { cor: '#f4900c', emoji: '🟧' },
-  roxo: { cor: '#8250df', emoji: '🟪' },
-  preto: { cor: '#24292f', emoji: '⬛' },
+  vermelho: { cor: '#d63a3a', emoji: '🟥' },
+  azul: { cor: '#2f7fc4', emoji: '🟦' },
+  verde: { cor: '#1f9a5a', emoji: '🟩' },
+  laranja: { cor: '#c96a12', emoji: '🟧' },
+  roxo: { cor: '#8a5cc7', emoji: '🟪' },
+  preto: { cor: '#5d7491', emoji: '⬛' },
 } as const;
 
 export type Cor = (typeof COR)[keyof typeof COR];

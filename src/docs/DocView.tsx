@@ -23,7 +23,7 @@ export function goTo(id: string) {
 const heading = (Tag: 'h1' | 'h2' | 'h3' | 'h4', cls: string) =>
   function Heading({ children }: { children?: ReactNode }) {
     return (
-      <Tag id={slug(textOf(children))} className={`scroll-mt-4 ${cls}`}>
+      <Tag id={slug(textOf(children))} className={`scroll-mt-[calc(var(--header-h,0px)+1rem)] ${cls}`}>
         {children}
       </Tag>
     );

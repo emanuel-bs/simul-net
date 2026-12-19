@@ -2,12 +2,14 @@
 import { scenarioParams, type ScenarioDef } from '../../../sim-core/ui';
 import { ALGO_NAME, bufferSegs, normalize, runFlow, type Algo, type CongParams, type Round } from '../engine';
 import { controls } from './controls';
+import { COR as PALETA } from '../../../sim-core/doc-chart';
 
 export const BASE: CongParams = { bw: 20, rtt: 50, buf: 1, loss: 0, dur: 20, shift: 'none', iw: 10, sack: true, fastConv: false, seed: 7 };
 
-const COR: Record<Algo, string> = { reno: '#dd2e44', cubic: '#2f80ed', bbr: '#2e9e4f' };
-const LARANJA = '#f4900c';
-const PRETO = '#24292f';
+// Paleta única dos gráficos da documentação (src/sim-core/doc-chart.ts).
+const COR: Record<Algo, string> = { reno: PALETA.vermelho.cor, cubic: PALETA.azul.cor, bbr: PALETA.verde.cor };
+const LARANJA = PALETA.laranja.cor;
+const PRETO = PALETA.preto.cor;
 
 /** Legenda em texto: vai para o Markdown (GitHub e wiki), que não desenha a legenda dentro do gráfico. O site a oculta e desenha a legenda dentro da figura. */
 const LEG_VAZAO = '**Legenda:** 🟥 Reno · 🟦 CUBIC · 🟩 BBR · ⬛ capacidade do enlace';
